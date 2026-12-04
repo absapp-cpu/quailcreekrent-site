@@ -1,0 +1,8 @@
+# Server-only files: these stay on Hostinger and never go in this repo.
+submit.php
+submissions/
+*.php
+.htaccess
+.user.ini
+*.log
+.DS_Store
